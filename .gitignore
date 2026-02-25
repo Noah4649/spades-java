@@ -1,0 +1,12 @@
+### IntelliJ IDEA ###
+out/
+# IntelliJ
+.idea/
+*.iml
+
+# Build output
+out/
+
+# OS junk
+.DS_Store
+Thumbs.db
